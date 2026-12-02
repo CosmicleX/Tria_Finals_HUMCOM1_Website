@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Camera illustration placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9cb9c"/>
+      <stop offset="1" stop-color="#fce5cd"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="660" cy="90" r="90" fill="#e69138" opacity="0.35"/>
+  <rect x="250" y="140" width="300" height="190" rx="24" fill="#783f04"/>
+  <rect x="330" y="106" width="140" height="52" rx="12" fill="#b45f06"/>
+  <circle cx="400" cy="235" r="70" fill="#e69138"/>
+  <circle cx="400" cy="235" r="42" fill="#fce5cd"/>
+  <circle cx="400" cy="235" r="18" fill="#b45f06"/>
+  <circle cx="512" cy="176" r="12" fill="#fce5cd"/>
+  <text x="400" y="398" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="4" fill="#783f04">PRIMARY CAMERAS &#183; PHOTO PLACEHOLDER</text>
+</svg>

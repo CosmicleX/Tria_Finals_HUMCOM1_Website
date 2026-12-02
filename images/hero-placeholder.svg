@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Abstract geometric placeholder artwork in warm editorial tones">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fce5cd"/>
+      <stop offset="1" stop-color="#f9cb9c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <circle cx="820" cy="320" r="240" fill="#e69138"/>
+  <circle cx="820" cy="320" r="150" fill="#b45f06"/>
+  <circle cx="820" cy="320" r="70" fill="#fce5cd"/>
+  <rect x="140" y="500" width="260" height="260" rx="28" fill="#783f04"/>
+  <path d="M480 760 A280 280 0 0 1 760 480" fill="none" stroke="#b45f06" stroke-width="36" stroke-linecap="round"/>
+  <circle cx="300" cy="250" r="60" fill="none" stroke="#783f04" stroke-width="20"/>
+  <rect x="470" y="180" width="36" height="36" rx="8" fill="#783f04"/>
+  <rect x="530" y="180" width="36" height="36" rx="8" fill="#b45f06"/>
+  <text x="600" y="852" text-anchor="middle" font-family="Georgia, serif" font-size="32" letter-spacing="6" fill="#783f04">HERO IMAGE PLACEHOLDER</text>
+</svg>
