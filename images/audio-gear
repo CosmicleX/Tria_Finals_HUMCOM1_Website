@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Audio waveform illustration placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9cb9c"/>
+      <stop offset="1" stop-color="#fce5cd"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="680" cy="360" r="90" fill="#e69138" opacity="0.3"/>
+  <g fill="#b45f06">
+    <rect x="220" y="180" width="24" height="80" rx="12"/>
+    <rect x="268" y="150" width="24" height="140" rx="12"/>
+    <rect x="316" y="110" width="24" height="220" rx="12"/>
+    <rect x="364" y="160" width="24" height="120" rx="12"/>
+  </g>
+  <g fill="#783f04">
+    <rect x="412" y="90" width="24" height="260" rx="12"/>
+    <rect x="460" y="140" width="24" height="160" rx="12"/>
+    <rect x="508" y="170" width="24" height="100" rx="12"/>
+    <rect x="556" y="195" width="24" height="50" rx="12"/>
+  </g>
+  <text x="400" y="408" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="4" fill="#783f04">PROFESSIONAL AUDIO &#183; PHOTO PLACEHOLDER</text>
+</svg>
